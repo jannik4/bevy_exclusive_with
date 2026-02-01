@@ -1,0 +1,11 @@
+[package]
+name = "bevy_exclusive_with"
+description = "A Bevy plugin to define exclusive sets of components for ergonomic querying."
+version = "0.1.0"
+edition = "2021"
+authors = ["Jannik Obermann <jannik.obermann@gmail.com>"]
+repository = "https://github.com/jannik4/bevy_exclusive_with"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+bevy = { version = "0.18.0", default-features = false }
